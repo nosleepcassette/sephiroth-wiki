@@ -125,6 +125,7 @@
   if (table) fetch("deck.json").then(r => r.json()).then(deck => {
     const SPREADS = { "One card": ["Today"], "Past, present, future": ["Past", "Present", "Future"], "Situation, obstacle, advice": ["Situation", "Obstacle", "Advice"],
       "You, me, us": ["You", "Me", "Us"], "Head, heart, body": ["Head", "Heart", "Body"],
+      "Five-card cross": ["Centre", "What feeds it", "What it moves toward", "Above, conscious", "Below, underneath"],
       "Celtic Cross": ["Present", "Obstacle", "Aim", "Basis", "Passing", "Approaching", "You", "Surroundings", "Hopes and fears", "Outcome"] };
     const make = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
     const pick = make("select"), deal = make("button", "Deal"), flips = make("input"), label = make("label"), hand = make("div", "", "hand"), bar = make("div", "", "bar");
